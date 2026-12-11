@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Neurosense, please cite it using the metadata below."
+title: "Neurosense: A Mobile App Exploring Efficient Coding Principles for Sensory Neuroscience in Images and Audio"
+type: software
+authors:
+  - family-names: Pookulangara
+    given-names: Rhea
+    affiliation: "University of Missouri; University of North Texas"
+  - family-names: Yousefian Jazi
+    given-names: Saba
+    affiliation: "University of North Texas"
+  - family-names: Moye
+    given-names: Ryan
+    affiliation: "University of North Texas"
+  - family-names: Zhao
+    given-names: Anne
+    affiliation: "Loyola University Chicago"
+  - family-names: Albert
+    given-names: Mark V.
+    affiliation: "University of North Texas"
+repository-code: "https://github.com/SabaJazi/Neurosense"
+license: MIT
+version: "1.3"
